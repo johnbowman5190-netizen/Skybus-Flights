@@ -1229,7 +1229,7 @@ routes_raw = [
         (1138, "KRIC", "KMYR", "Mon, Wed, Fri, Sun"),  # Myrtle Beach, SC
         (1140, "KRIC", "KCHO", "Mon, Fri"),            # Charlottesville, VA
         (1142, "KRIC", "KIPT", "Thu, Sun"),            # Williamsport, PA
-        (1144, "KRIC", "KECP", "Tue, Thu, Sat"),       # Panama City Beach, FL
+        (1144, "KRIC", "KPGD", "Tue, Thu, Sat"),       # Punta Gorda, FL
         (1146, "KRIC", "KERI", "Mon, Wed, Fri"),       # Erie, PA
         (1148, "KRIC", "KGSO", "Tue, Thu, Sat"),       # Greensboro, NC
         (1150, "KRIC", "KJQF", "Tue, Thu, Sat"),       # Concord / Charlotte, NC
